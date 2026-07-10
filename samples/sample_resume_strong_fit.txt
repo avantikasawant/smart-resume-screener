@@ -1,0 +1,21 @@
+Riya Sharma
+riya.sharma@email.com | github.com/riyasharma
+
+Summary
+Backend-focused engineer with 2 years of experience building REST APIs in Python.
+
+Skills
+Python, FastAPI, PostgreSQL, SQLAlchemy, Docker, Git, AWS (EC2, S3), REST API design
+
+Experience
+Backend Engineer @ Nimbus Cloud (2023 - Present)
+- Built and maintained FastAPI microservices handling 50k+ daily requests
+- Migrated legacy MySQL schema to PostgreSQL, cutting query latency by 30%
+- Set up CI/CD pipeline with GitHub Actions and Docker
+
+Software Engineer Intern @ Fintrack Labs (2022 - 2023)
+- Developed REST endpoints for a transaction categorization service in Django
+- Wrote integration tests, raising coverage from 40% to 85%
+
+Education
+B.Tech in Computer Science, Pune Institute of Technology, 2023

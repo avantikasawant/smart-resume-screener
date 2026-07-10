@@ -1,0 +1,16 @@
+Backend Engineer - Python
+
+We're looking for a Backend Engineer to build and maintain our core API services.
+
+Requirements:
+- 1-3 years experience with Python (FastAPI or Django)
+- Solid understanding of REST API design
+- Experience with SQL databases (PostgreSQL/MySQL)
+- Familiarity with Git and CI/CD pipelines
+- Bonus: experience with LLM/AI integrations, Docker, or cloud platforms (AWS/GCP)
+
+Responsibilities:
+- Design and implement backend services and APIs
+- Write clean, tested, maintainable code
+- Collaborate with frontend engineers on API contracts
+- Participate in code reviews

@@ -1,0 +1,19 @@
+Aman Verma
+aman.verma@email.com
+
+Summary
+Frontend developer with a focus on marketing sites and UI polish.
+
+Skills
+JavaScript, React, HTML, CSS, Figma, WordPress
+
+Experience
+Frontend Developer @ PixelCraft Studio (2022 - Present)
+- Built marketing landing pages in React and WordPress
+- Collaborated with designers to implement pixel-perfect UI from Figma
+
+Freelance Web Designer (2020 - 2022)
+- Delivered 15+ small business websites using WordPress and vanilla JS
+
+Education
+B.Sc in Multimedia Design, City College, 2021
