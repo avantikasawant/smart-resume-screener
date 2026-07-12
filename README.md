@@ -12,34 +12,22 @@ descriptions, surfacing shortlisted candidates with clear justification.
 ## Architecture
 
 ```
-                ┌────────────────────┐
-                │   React Frontend    │  (Vite, port 5173)
-                │  upload · JD form   │
-                │  ranked results UI  │
-                └─────────┬───────────┘
-                          │ REST (fetch, proxied /api → :8000)
-                ┌─────────▼───────────┐
-                │   FastAPI Backend    │  (port 8000)
-                │  main.py — routes    │
-                ├───────────┬──────────┤
-                │ parser.py │matcher.py│
-                │ (PDF/TXT  │ (Anthropic│
-                │  → text)  │  API calls)│
-                └─────┬─────┴─────┬────┘
-                      │           │
-              ┌───────▼───┐  ┌────▼─────────┐
-              │  SQLite    │  │ Anthropic API │
-              │(database.py)│  │ (claude-sonnet-5) │
-              └────────────┘  └──────────────┘
-```
+               │ (PDF/TXT  │ (Gemini   │
+│  → text)  │  API calls)│
+└─────┬─────┴─────┬────┘
+      │           │
+┌───────▼───┐  ┌────▼─────────┐
+│  SQLite    │  │  Gemini API   │
+│(database.py)│  │(gemini-flash-latest)│
+└────────────┘  └──────────────┘
 
 **Flow:**
 1. User uploads a resume (PDF/TXT) → `parser.py` extracts raw text.
-2. `matcher.py` calls the Anthropic API once to pull structured fields
+2. `matcher.py` calls the Gemini API once to pull structured fields
    (name, skills, experience, education) as JSON.
 3. Resume is stored in SQLite (`database.py`).
 4. User pastes a job description → stored as its own record.
-5. "Run matching" calls the Anthropic API once per resume to score fit
+5. "Run matching" calls the Gemini API once per resume to score fit
    (1–10) with a written justification, stores the match, and the frontend
    renders a ranked, color-coded shortlist.
 
@@ -49,7 +37,7 @@ descriptions, surfacing shortlisted candidates with clear justification.
 |------------|------------------------------------------------------|
 | Backend    | FastAPI (Python), SQLite                             |
 | Frontend   | React + Vite                                          |
-| LLM        | Anthropic API (`claude-sonnet-5`)                     |
+| LLM        | Gemini API (`claude-sonnet-5`)                     |
 | Parsing    | `pdfplumber` for PDF text extraction                  |
 
 ## Project Structure
@@ -83,8 +71,7 @@ python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
-cp .env.example .env
-# edit .env and set ANTHROPIC_API_KEY=sk-ant-...
+# edit .env and set GEMINI_API_KEY=... (free key: https://aistudio.google.com/apikey).
 
 uvicorn main:app --reload --port 8000
 ```
