@@ -70,8 +70,8 @@ cd backend
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
+# edit .env and set GEMINI_API_KEY=... (free key: https://aistudio.google.com/apikey)
 
-# edit .env and set GEMINI_API_KEY=... (free key: https://aistudio.google.com/apikey).
 
 uvicorn main:app --reload --port 8000
 ```
@@ -134,6 +134,4 @@ actual skills/experience/gaps) rather than a generic answer.
 
 ## Demo Video
 
-_Add a link here to your 2–3 min demo video walking through: uploading a
-resume, saving a job description, running matching, and reading the
-ranked shortlist with justifications._
+https://1drv.ms/v/c/21f5ac335b06ae53/IQAxaKXHR7aDRKqcPRGFj06sAfH2y2xlxlZwICk7Q6dFdp8?e=rn955A
