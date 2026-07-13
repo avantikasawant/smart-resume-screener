@@ -37,7 +37,7 @@ descriptions, surfacing shortlisted candidates with clear justification.
 |------------|------------------------------------------------------|
 | Backend    | FastAPI (Python), SQLite                             |
 | Frontend   | React + Vite                                          |
-| LLM        | Gemini API (`claude-sonnet-5`)                     |
+| LLM        | Gemini API                      |
 | Parsing    | `pdfplumber` for PDF text extraction                  |
 
 ## Project Structure
